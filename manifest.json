@@ -1,0 +1,37 @@
+{
+  "name": "Modern Clock App",
+  "short_name": "Clock",
+  "description": "A modern clock application with timer, stopwatch, and widget mode",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#3b82f6",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><circle cx='256' cy='256' r='256' fill='%233b82f6'/><circle cx='256' cy='256' r='200' fill='%23111827'/><line x1='256' y1='256' x2='256' y2='150' stroke='white' stroke-width='12' stroke-linecap='round'/><line x1='256' y1='256' x2='320' y2='256' stroke='white' stroke-width='10' stroke-linecap='round'/><circle cx='256' cy='256' r='15' fill='white'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Open Timer",
+      "short_name": "Timer",
+      "description": "Open the timer directly",
+      "url": "/?view=timer"
+    },
+    {
+      "name": "Open Stopwatch",
+      "short_name": "Stopwatch",
+      "description": "Open the stopwatch directly",
+      "url": "/?view=stopwatch"
+    }
+  ],
+  "permissions": [
+    "notifications"
+  ]
+}
